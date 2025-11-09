@@ -2,6 +2,9 @@
 
 
 int main(){
-    printf("hello world0");
+    int a;
+    printf("hell");
+    scanf("%d", &a);
     return 0;
+
 }
